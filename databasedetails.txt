@@ -1,0 +1,6 @@
+database_name -> movie_mangagement
+4 tables in the database which are as follows
+#table_1 -> user(id,username,password)
+#table_2 -> movie_table(genres,release_date,title,rating,cast,director)
+#table_3 -> user(id,username,password)
+#table_4 -> user(id,username,password)
